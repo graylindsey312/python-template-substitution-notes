@@ -1,0 +1,3 @@
+{"template": "Hello $name", "values": {"name": "Ada"}}
+{"template": "$$${amount}", "values": {"amount": 12}}
+{"template": "${x}/${x}", "values": {"x": "a"}}
